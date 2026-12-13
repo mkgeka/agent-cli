@@ -56,13 +56,13 @@ avoid `-y` on anything you cannot afford to have changed.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mkgeka/agent-cli/main/install.sh | bash
 ```
 
 Prefer to read the script first?
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/mkgeka/agent-cli/main/install.sh -o install.sh
 less install.sh
 bash install.sh
 ```
@@ -360,8 +360,8 @@ rm -rf ~/.agent-cli ~/.cache/agent-cli   # also remove your settings, history an
    shasum -a 256 agent-cli-macos-arm64 > agent-cli-macos-arm64.sha256
    ```
 
-3. Upload **both** files as assets of a release (for GitHub: `gh release create vX.Y.Z agent-cli-macos-arm64 agent-cli-macos-arm64.sha256`).
-4. Set `DEFAULT_REPO` at the top of `install.sh` to your `owner/repo` and publish the script in the repo,
+3. Upload **both** files as assets of a release (on [github.com/mkgeka/agent-cli/releases](https://github.com/mkgeka/agent-cli/releases) choose **Draft a new release**, or run `gh release create vX.Y.Z agent-cli-macos-arm64 agent-cli-macos-arm64.sha256 --repo mkgeka/agent-cli`).
+4. `DEFAULT_REPO` at the top of `install.sh` is already set to `mkgeka/agent-cli`. Publish the script in that repo,
    together with this `README.md` and the `assets/` folder (the README shows `assets/agent-cli-architecture.png`;
    keep the same relative path or the image will not display).
    For another host, users can set `AGENT_CLI_BASE_URL=https://host/path` (the folder holding both files).

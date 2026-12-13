@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # agent-cli installer - macOS, Apple Silicon (arm64).
 #
-#   curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/mkgeka/agent-cli/main/install.sh | bash
 #   # or, to read it first:
 #   curl -fsSL <url>/install.sh -o install.sh && less install.sh && bash install.sh
 #
@@ -26,7 +26,7 @@
 set -euo pipefail
 
 # ---- publisher settings: edit once, before publishing ---------------------------------
-DEFAULT_REPO="OWNER/REPO"            # GitHub "owner/repo" that holds the release assets
+DEFAULT_REPO="mkgeka/agent-cli"      # GitHub "owner/repo" that holds the release assets
 ASSET="agent-cli-macos-arm64"        # release asset name; "<ASSET>.sha256" must sit next to it
 MIN_MACOS_DEFAULT="26"               # the binary is built on macOS 26; lower it if you rebuild with an older deployment target
 # ---------------------------------------------------------------------------------------

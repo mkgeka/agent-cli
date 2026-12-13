@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="agent-cli sends prompts from your Mac only to open-weight models running in your own AWS account; the model developers have no data path; private data center support is planned.">
+  <title>agent-cli keeps your code in your own cloud</title>
+  <desc>Your Mac runs agent-cli, which asks before it edits files or runs commands. It sends prompts and file excerpts over HTTPS to open-weight models (DeepSeek V3.2 and Qwen3-32B) on Amazon Bedrock inside your own AWS account, and gets back answers and tool requests that you approve. The model developers have no data path. A private data center option with Ollama or vLLM is planned for a future release.</desc>
+  <defs>
+    <marker id="arrowInk" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="18" refX="20" refY="9" orient="auto">
+      <polygon points="0,0 22,9 0,18" fill="#12263A"/>
+    </marker>
+    <marker id="arrowTeal" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="18" refX="20" refY="9" orient="auto">
+      <polygon points="0,0 22,9 0,18" fill="#0E8F7E"/>
+    </marker>
+    <marker id="arrowAmber" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="18" refX="20" refY="9" orient="auto">
+      <polygon points="0,0 22,9 0,18" fill="#B7791F"/>
+    </marker>
+  </defs>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <rect width="1080" height="1350" fill="#FFFFFF"/>
+
+    <!-- Title -->
+    <text x="60" y="104" font-size="58" font-weight="700" fill="#12263A">agent-cli keeps your code</text>
+    <text x="60" y="172" font-size="58" font-weight="700" fill="#12263A">in your own cloud</text>
+    <text x="60" y="224" font-size="28" fill="#4A5B6C">An AI coding assistant built on open-weight models</text>
+
+    <!-- Block A: your Mac -->
+    <rect x="120" y="270" width="840" height="290" rx="22" fill="#EEF4FB" stroke="#3B6EA8" stroke-width="3"/>
+    <text x="150" y="314" font-size="22" font-weight="700" letter-spacing="3" fill="#3B6EA8">YOUR MAC</text>
+    <rect x="150" y="340" width="240" height="190" rx="14" fill="#FFFFFF" stroke="#3B6EA8" stroke-width="2"/>
+    <text x="270" y="414" font-size="32" font-weight="700" text-anchor="middle" fill="#12263A">Your project</text>
+    <text x="270" y="454" font-size="32" font-weight="700" text-anchor="middle" fill="#12263A">files</text>
+    <text x="270" y="498" font-size="22" text-anchor="middle" fill="#4A5B6C">stay on this Mac</text>
+    <line x1="394" y1="435" x2="430" y2="435" stroke="#12263A" stroke-width="4" marker-end="url(#arrowInk)"/>
+    <rect x="434" y="340" width="496" height="190" rx="14" fill="#12263A"/>
+    <text x="466" y="392" font-size="38" font-weight="700" fill="#FFFFFF">agent-cli</text>
+    <text x="466" y="436" font-size="26" fill="#DDE7F1">Asks before it edits or runs</text>
+    <text x="466" y="472" font-size="26" fill="#DDE7F1">Stays in your project folder</text>
+    <text x="466" y="508" font-size="26" fill="#DDE7F1">Logs every action locally</text>
+
+    <!-- Arrows A <-> B -->
+    <line x1="480" y1="562" x2="480" y2="718" stroke="#12263A" stroke-width="5" marker-end="url(#arrowInk)"/>
+    <text x="456" y="622" font-size="25" font-weight="700" text-anchor="end" fill="#12263A">prompts +</text>
+    <text x="456" y="654" font-size="25" font-weight="700" text-anchor="end" fill="#12263A">file excerpts</text>
+    <text x="456" y="686" font-size="22" text-anchor="end" fill="#4A5B6C">over HTTPS</text>
+
+    <line x1="620" y1="718" x2="620" y2="562" stroke="#0E8F7E" stroke-width="5" marker-end="url(#arrowTeal)"/>
+    <text x="644" y="622" font-size="25" font-weight="700" fill="#0E8F7E">answers +</text>
+    <text x="644" y="654" font-size="25" font-weight="700" fill="#0E8F7E">tool requests</text>
+    <text x="644" y="686" font-size="22" fill="#4A5B6C">you approve each</text>
+
+    <!-- Block B: your AWS account -->
+    <rect x="120" y="720" width="560" height="300" rx="22" fill="#E8F6F3" stroke="#0E8F7E" stroke-width="3"/>
+    <text x="150" y="764" font-size="22" font-weight="700" letter-spacing="3" fill="#0E8F7E">YOUR AWS ACCOUNT</text>
+    <text x="150" y="796" font-size="22" fill="#4A5B6C">the region you choose</text>
+    <rect x="150" y="812" width="500" height="58" rx="12" fill="#FFFFFF" stroke="#0E8F7E" stroke-width="2"/>
+    <text x="400" y="852" font-size="30" font-weight="700" text-anchor="middle" fill="#12263A">Amazon Bedrock</text>
+    <rect x="150" y="888" width="240" height="84" rx="12" fill="#FFFFFF" stroke="#0E8F7E" stroke-width="2"/>
+    <text x="270" y="926" font-size="28" font-weight="700" text-anchor="middle" fill="#12263A">DeepSeek V3.2</text>
+    <text x="270" y="958" font-size="22" text-anchor="middle" fill="#4A5B6C">main model</text>
+    <rect x="410" y="888" width="240" height="84" rx="12" fill="#FFFFFF" stroke="#0E8F7E" stroke-width="2"/>
+    <text x="530" y="926" font-size="28" font-weight="700" text-anchor="middle" fill="#12263A">Qwen3-32B</text>
+    <text x="530" y="958" font-size="22" text-anchor="middle" fill="#4A5B6C">helper model</text>
+    <text x="400" y="1006" font-size="22" text-anchor="middle" fill="#4A5B6C">IAM · optional PrivateLink · CloudWatch</text>
+
+    <!-- Model developers: no data path -->
+    <line x1="684" y1="885" x2="756" y2="885" stroke="#8A94A0" stroke-width="4" stroke-dasharray="10 8"/>
+    <line x1="708" y1="867" x2="732" y2="903" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/>
+    <line x1="732" y1="867" x2="708" y2="903" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/>
+    <rect x="760" y="800" width="240" height="170" rx="18" fill="#F2F4F6" stroke="#8A94A0" stroke-width="2"/>
+    <text x="880" y="856" font-size="28" font-weight="700" text-anchor="middle" fill="#5B6773">Model</text>
+    <text x="880" y="890" font-size="28" font-weight="700" text-anchor="middle" fill="#5B6773">developers</text>
+    <text x="880" y="940" font-size="24" font-weight="700" text-anchor="middle" fill="#C0392B">no data path</text>
+
+    <!-- Block C: planned private data center -->
+    <path d="M120,470 H70 V1155 H116" fill="none" stroke="#B7791F" stroke-width="5" stroke-dasharray="14 10" marker-end="url(#arrowAmber)"/>
+    <rect x="120" y="1070" width="880" height="170" rx="22" fill="#FFF8E7" stroke="#B7791F" stroke-width="3" stroke-dasharray="14 10"/>
+    <text x="150" y="1114" font-size="22" font-weight="700" letter-spacing="3" fill="#B7791F">YOUR PRIVATE DATA CENTER</text>
+    <rect x="650" y="1088" width="330" height="42" rx="21" fill="#B7791F"/>
+    <text x="815" y="1117" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">PLANNED · FUTURE RELEASE</text>
+    <text x="150" y="1168" font-size="30" font-weight="700" fill="#12263A">The same open models on your own hardware</text>
+    <text x="150" y="1208" font-size="26" fill="#4A5B6C">via Ollama, vLLM or similar</text>
+
+    <!-- Footer -->
+    <text x="540" y="1298" font-size="26" font-weight="700" text-anchor="middle" fill="#12263A">Open-weight models  ·  One checksummed binary  ·  No telemetry</text>
+  </g>
+</svg>
